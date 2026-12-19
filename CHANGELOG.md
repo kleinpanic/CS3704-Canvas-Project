@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [unreleased]
 
+### Changed — HF agent demo Space links removed
+
+- `README.md`, `docs-site/`: removed links to the `canvas-calendar-agent-demo` Space, which is private for now because its model is no longer on the Hub.
+
 ## [2.2.0] - 2026-05-22
 
 ### Changed — .planning/ removed from git tracking

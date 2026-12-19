@@ -7,7 +7,7 @@ The Canvas Calendar Agent is **live, free to try, and requires no setup**. Click
 | Surface | Link | What it is |
 |---|---|---|
 | Browser demo | [kleinpanic.github.io/CS3704-Canvas-Project/agent-demo/](https://kleinpanic.github.io/CS3704-Canvas-Project/agent-demo/) | Polished chat UI, 18 tool buttons, runs on this site |
-| HuggingFace Space | [kleinpanic93/canvas-calendar-agent-demo](https://huggingface.co/spaces/kleinpanic93/canvas-calendar-agent-demo) | The live inference Space (ZeroGPU) |
+| HuggingFace Space | `kleinpanic93/canvas-calendar-agent-demo` | The inference Space (ZeroGPU), private for now |
 | Cloudflare Worker proxy | [cs3704-demo-proxy.kleinpanic.workers.dev](https://cs3704-demo-proxy.kleinpanic.workers.dev) | Holds HF auth server-side; no tokens reach the browser |
 
 The browser demo calls the Worker, which calls the Space. First request after a quiet period takes ~30 s while ZeroGPU cold-starts; subsequent requests are fast.
