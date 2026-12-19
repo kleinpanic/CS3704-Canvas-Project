@@ -1,5 +1,5 @@
-gradio==6.7.0  # rolled back from 6.x: chat_stream binding broken in gradio 6 introspection. CVE GHSA-39mp-8hj3-5c49 (path traversal) is not exposed in this Space (no filesystem inputs).
-transformers==5.8.0  # pinned because git-HEAD broke us once
+gradio==6.16.0  # >=6.16.0 fixes GHSA-7hp7-4p35-3cx2, GHSA-6655-8ph2-63j3, GHSA-j36p-7w88-g82j
+transformers==5.10.1  # pinned because git-HEAD broke us once; >=5.10.0 fixes GHSA-xrqw-3rrv-vx5w (5.10.0 itself is yanked)
 # The torch CVEs fixed in 2.8.0 are not exposed in this Space's request path
-accelerate==1.7.0  # pinned because git-HEAD broke us once
+accelerate==1.15.0  # pinned because git-HEAD broke us once; >=1.15.0 fixes GHSA-4j2p-28q2-5m79
 spaces
